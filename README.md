@@ -1,91 +1,39 @@
 # hernanmedina-web
 
-Primera versión de la landing page profesional de Hernán Medina para hernanmedina.com.
+Página de consultoría tecnológica independiente de Hernán Felipe Medina Sánchez en [www.hernanmedina.com](https://www.hernanmedina.com/).
 
-## Descripción
-
-Landing page estática enfocada en consultoría técnica para redes empresariales, infraestructura, automatización, troubleshooting, documentación técnica, monitoreo, datacenter, operación inteligente, mentoría y capacitación técnica.
-
-## Stack
-
-- HTML
-- CSS
-- JavaScript vanilla
-
-No usa backend, base de datos, frameworks, analítica, formularios funcionales ni dependencias externas.
+El sitio presenta diagnóstico de redes, modernización, automatización, acompañamiento y [soporte especializado N3 para equipos IT, mesas de ayuda y NOC](index.html#soporte-n3). La primera conversación se coordina por [correo](mailto:contacto@hernanmedina.com) o [LinkedIn](https://www.linkedin.com/in/ing-hernan-medina). Las certificaciones enlazan a [Credly](https://www.credly.com/users/hernan-felipe-medina-sanchez).
 
 ## Estructura
 
-```text
-/index.html
-/README.md
-/PROJECT_RULES.md
-/PROFILE_CONTEXT.md
-/CONTENT.md
-/css/styles.css
-/js/main.js
-/assets/images/
-/assets/icons/
+- `index.html` contiene el contenido, la navegación por anclas, los desplegables nativos y los metadatos.
+- `css/styles.css` define el diseño desde móvil hasta escritorio.
+- `js/main.js` controla el menú móvil y marca la sección activa.
+- `assets/images/` contiene la ilustración de red en dos tamaños WebP y la vista previa social de 1200 × 630 píxeles.
+- `assets/icons/LICENSE.txt` incluye las licencias de los iconos Lucide integrados en el HTML.
+
+El sitio usa HTML, CSS y JavaScript sin compilación ni dependencias de ejecución. Los archivos de referencia locales `CONTENT.md`, `PROJECT_RULES.md` y `PROFILE_CONTEXT.md` están excluidos de Git. El navegador lee el contenido de `index.html`.
+
+## Prueba local
+
+Abre `index.html` directamente o, desde la raíz del proyecto, ejecuta lo siguiente.
+
+```powershell
+python -m http.server 8000 --bind 127.0.0.1
 ```
 
-## Probar localmente
+Abre http://127.0.0.1:8000/ y detén el servidor con Ctrl+C al terminar.
 
-La página puede abrirse directamente desde `index.html` en un navegador moderno.
+1. Revisa la portada y el menú a 360, 390 y 412 píxeles, en tablet y en escritorio.
+2. Comprueba que el botón principal lleve a Contacto y el secundario a Servicios.
+3. Recorre la página con Tab. Usa Enter para los enlaces, Escape para cerrar el menú y espacio para desplegar los detalles.
+4. Comprueba el destinatario y el asunto del correo sin enviarlo. Revisa los enlaces a LinkedIn y Credly.
+5. Desde Servicios, abre el enlace a soporte N3, despliega ambas áreas y comprueba que «Conversemos sobre tu operación» lleve a Contacto.
 
-También puede servirse con un servidor estático:
+## Contenido futuro
 
-```bash
-python -m http.server 8000
-```
+Para incorporar una fotografía profesional, añade una imagen autorizada con dimensiones y texto alternativo en el punto indicado dentro de `.profile`. Cada `details` de `.experiments` admite una figura, un video con subtítulos, una demostración, un caso de estudio o un enlace a una publicación técnica. Revisa la confidencialidad del material antes de incluirlo.
 
-Luego abrir:
+## Publicación
 
-```text
-http://localhost:8000
-```
-
-## Publicar en Cloudflare Pages
-
-Configuración esperada:
-
-- Framework preset: None
-- Build command: vacío
-- Build output directory: /
-
-Conectar el repositorio de GitHub a Cloudflare Pages y asociar el dominio oficial:
-
-```text
-hernanmedina.com
-```
-
-## Contacto
-
-Correo público oficial:
-
-```text
-contacto@hernanmedina.com
-```
-
-LinkedIn oficial:
-
-```text
-https://www.linkedin.com/in/ing-hernan-medina
-```
-
-Credly oficial:
-
-```text
-https://www.credly.com/users/hernan-felipe-medina-sanchez
-```
-
-WhatsApp oficial:
-
-```text
-https://wa.me/573123794517
-```
-
-## Pendiente para una segunda versión
-
-- Definir enlace oficial de GitHub si se desea mostrar funcionalmente.
-- Evaluar nuevas secciones solo cuando el contenido quede autorizado en `CONTENT.md`.
-- Mantener cualquier dato nuevo dentro de `PROJECT_RULES.md`, `PROFILE_CONTEXT.md` o `CONTENT.md` antes de publicarlo.
+Conservar la integración existente de Cloudflare Pages con el repositorio, sin preset de framework, con el comando de compilación vacío y la raíz `/` como directorio publicado. Tras aprobar y publicar los cambios, verificar que la URL canónica y la imagen de Open Graph sean accesibles y revisar la vista previa en LinkedIn.
