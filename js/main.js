@@ -1,3 +1,14 @@
+// El WebP puede fallar antes de que se ejecute este script diferido.
+const networkImage = document.querySelector("img.network");
+function useJpeg() {
+  networkImage.removeAttribute("srcset");
+}
+if (networkImage.complete && !networkImage.naturalWidth) {
+  useJpeg();
+} else {
+  networkImage.addEventListener("error", useJpeg, { once: true });
+}
+
 const header = document.querySelector(".site-header");
 const toggle = header.querySelector(".nav-toggle");
 const nav = document.getElementById("primary-nav");

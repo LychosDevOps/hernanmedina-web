@@ -9,7 +9,7 @@ El sitio presenta diagnóstico de redes, modernización, automatización, acompa
 - `index.html` contiene el contenido, la navegación por anclas, los desplegables nativos y los metadatos.
 - `css/styles.css` define el diseño desde móvil hasta escritorio.
 - `js/main.js` controla el menú móvil y marca la sección activa.
-- `assets/images/` contiene la ilustración de red en dos tamaños WebP y la vista previa social de 1200 × 630 píxeles.
+- `assets/images/` contiene la ilustración de red en dos tamaños WebP, un JPEG de respaldo y la vista previa social de 1200 × 630 píxeles.
 - `assets/icons/LICENSE.txt` incluye las licencias de los iconos Lucide integrados en el HTML.
 
 El sitio usa HTML, CSS y JavaScript sin compilación ni dependencias de ejecución. Los archivos de referencia locales `CONTENT.md`, `PROJECT_RULES.md` y `PROFILE_CONTEXT.md` están excluidos de Git. El navegador lee el contenido de `index.html`.
